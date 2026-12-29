@@ -1,0 +1,6 @@
+---
+layout: none
+permalink: /mehul-portfolio/
+---
+{% capture portfolio %}{% include_relative index.html %}{% endcapture %}
+{{ portfolio | replace: 'href="./', 'href="/' | replace: 'src="./', 'src="/' }}
